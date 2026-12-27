@@ -1,0 +1,23 @@
+# secrets
+.env
+*.pem
+secrets/
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# generated artifacts
+chroma_db/
+data/processed/*.parquet
+data/processed/*.faiss
+*.log
+
+# os / editor
+.DS_Store
+.idea/
+.vscode/

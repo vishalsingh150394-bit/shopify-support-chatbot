@@ -1,0 +1,28 @@
+# Core
+pandas
+numpy
+pyyaml
+python-dotenv
+requests
+pydantic
+
+# Retrieval
+chromadb
+sentence-transformers
+rank-bm25
+
+# LLM and orchestration
+langchain
+langchain-community
+langchain-groq
+
+# Evaluation
+ragas
+datasets
+
+# App
+streamlit
+
+# Dev
+pytest
+jupyter

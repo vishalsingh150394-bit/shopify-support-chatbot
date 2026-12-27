@@ -1,0 +1,44 @@
+# Single place for settings, so that ablation runs are comparable.
+project:
+  store_name: ShopEasy            # dummy store used in the SOP
+
+languages: [en, hi, hinglish]
+
+chunking:
+  policy_chunk_tokens: 400
+  policy_chunk_overlap: 60
+  faq_one_pair_per_chunk: true
+
+embedding:
+  model: BAAI/bge-m3              # multilingual; alternative: intfloat/multilingual-e5-base
+
+vector_db:
+  type: chroma
+  path: chroma_db
+  collection: support_kb
+
+retrieval:
+  mode: dense                     # dense | hybrid
+  top_k: 4
+  use_reranker: false
+  reranker_model: BAAI/bge-reranker-base
+
+llm:
+  provider: groq
+  model: TODO_choose_groq_model   # P3: set the model name after checking Groq's current list
+  temperature: 0.1
+  max_tokens: 500
+
+shopify:
+  api_version: "2026-07"          # P4: verify the latest stable version in Shopify docs
+  verify_email_match: true
+  max_verification_attempts: 3
+
+evaluation:
+  judge_model: TODO_choose_judge_model   # use a different model from the generator if possible
+  test_set_path: data/eval/test_set.csv
+  results_dir: data/eval/results
+
+paths:
+  raw: data/raw
+  processed: data/processed

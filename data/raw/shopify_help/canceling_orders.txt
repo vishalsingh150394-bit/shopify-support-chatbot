@@ -1,0 +1,179 @@
+Canceling orders
+You can cancel, archive, and delete orders. Canceling an order means that you're stopping an order that's in process. Archiving an order means that you're done with the order and want to remove it from your open orders list. Deleting an order means that you're removing it from your Shopify admin.
+
+On this page
+Canceling orders
+Orders that can't be canceled
+Archive orders manually
+Delete an order
+Canceling orders
+
+
+Canceling an order indicates that you're halting order processing. For example, if a customer requests a cancellation or you suspect the order is fraudulent, then you can cancel the order to help prevent staff or fulfillment services from continuing work on the order. You can also cancel an order if an item was ordered and isn't available.
+
+To let customers request to cancel unfulfilled items themselves before an order ships, you can set up self-serve returns and cancellations.
+
+If you sell to customers in the European Union (EU), then review EU right of withdrawal compliance to learn whether the EU right of withdrawal and the electronic withdrawal function requirement apply to your business. To set up your return and cancellation rules for the EU, refer to meeting EU right of withdrawal requirements.
+
+Depending on the state of the order when you cancel it, you might need to do follow-up actions.
+
+State of the order	Follow-up actions
+Paid for but no items are fulfilled	When you cancel the order, there are three refund options:
+Refund the full amount to original payment: A full refund is issued to your customer's original payment method. This option is selected by default.
+Refund the full amount to store credit: A full refund is issued to your customer as store credit. You need to have the Refund to store credit Orders permission to refund to store credit.
+Refund later: A refund isn't issued to your customer when you cancel the order. Consider using the Later option in the following cases:
+You want to issue a partial refund.
+You want to split a refund between the original payment method and store credit.
+You want to investigate the canceled order before issuing a refund.
+To avoid chargebacks, ensure that you track non-refunded orders for follow-up.
+
+If you use a third-party fulfillment service, then you might need to follow up.
+
+If you purchased a shipping label for this order, then you can void the label.
+
+Fulfilled but payment isn't collected	Canceling an order prevents you from collecting payment. To get items returned, use the returns process.
+Not paid and not fulfilled	Archive the order if it isn't automatically archived.
+Already refunded	Don't cancel an already refunded order in bulk. Bulk cancellation can trigger duplicate refund processing because the refund prompt might not be displayed. If you need to cancel an already refunded order, then cancel it individually and select the Later refund option. If you use Shopify Collective with automatic payments, then canceling an already refunded order can result in payment deductions from your payout balance.
+Note
+Credit card transaction fees aren't returned to you when you issue a refund.
+
+After you cancel an order, the details about what items are restocked and refunded is stored in the order's Timeline.
+
+When you cancel an order, the payment status changes as follows:
+
+If the payment wasn't captured, then the payment status changes to Voided.
+If the payment was fully refunded, then the payment status changes to Refunded.
+Later, if you issue a partial refund for a canceled order, then the payment status changes to Partially refunded.
+
+Cancel orders individually
+From your Shopify admin, go to Orders.
+
+Click the order that you want to cancel.
+
+Click More actions > Cancel order.
+
+In the Refund payment section, choose how you want to refund the payment:
+
+To issue a full refund to the original payment method, select Original payment method.
+To issue a full refund to store credit, select Store credit, and then select the store credit expiry from the drop-down menu.
+To issue a refund later, select Later.
+In the Reason for cancellation drop-down menu, select the reason of order cancellation.
+
+Optional: In the Staff note field, enter an internal note about the order cancellation.
+
+Optional: If you don't want to restock the items, then deselect Restock inventory. The Restock inventory option is selected by default, which returns the canceled items to your inventory.
+
+Optional: If you don't want to notify the customer about the order cancellation, then deselect Send a notification to the customer. The Send a notification to the customer option is selected by default.
+
+Click Cancel order.
+
+Cancel orders in bulk
+You can cancel multiple orders in bulk using the Cancel order bulk action. When you cancel orders in bulk, an indicator in your admin displays the progress of the order cancellations.
+
+Caution
+When you cancel orders in bulk, the Refund payment prompt might not be displayed. In this case, all canceled orders are refunded immediately, including orders that have already been refunded, which can trigger duplicate refund processing. Cancel orders individually when you need to select the Later refund option or when any selected orders have already been refunded.
+
+Steps:
+From your Shopify admin, go to Orders.
+
+Select the orders that you want to cancel using the checkboxes.
+
+Click Horizontal menu, and then click Cancel orders.
+
+In the Refund payment section, choose how you want to refund the payments:
+
+To issue a full refund to the original payment method, select Original payment method.
+To issue a full refund to store credit, select Store credit, and then select the store credit expiry from the drop-down menu.
+To issue a refund later, select Later.
+In the Reason for cancellation drop-down menu, select the reason for order cancellation.
+
+Optional: In the Staff note field, enter an internal note about the order cancellation.
+
+Optional: If you don't want to restock the items, then deselect Restock inventory. The Restock inventory option is selected by default, which returns the canceled items to your inventory.
+
+Optional: If you don't want to notify your customers about the order cancellation, then deselect Send a notification to the customer. The Send a notification to the customer option is selected by default.
+
+Click Cancel orders.
+
+Cancel an order after a lost chargeback
+If you lost a chargeback and the disputed amount was already deducted from your payout, then you can cancel the affected order without sending a second refund to the customer. Cancel the order individually and select the Later refund option, so that no further refund is issued.
+
+Note
+When you cancel the order, a message about refunding the original payment method is displayed. This message doesn't mean that an additional payment is sent to the customer. Selecting Later closes the order without triggering a second refund.
+
+Steps:
+From your Shopify admin, go to Orders.
+
+Click the order that you want to cancel.
+
+Click More actions > Cancel order.
+
+In the Refund payment section, select Later.
+
+Click Cancel order.
+
+Orders that can't be canceled
+
+
+You can't cancel some orders due to reasons such as the order's current state, payment status, or other restrictions. If you don't have the Cancel order option, then you can't cancel the order.
+
+Individual order restrictions
+If an order is in Pending payment status with scheduled payments, then you might be unable to cancel it. Learn more about orders with pending payments.
+After an order is partially fulfilled, you can't cancel it. You can cancel the fulfillment to make the order eligible for cancellation, or issue refunds and manage returns.
+If your order is being processed by a third-party fulfillment service, you might need to cancel the order through that service's system before canceling in Shopify. Check with your fulfillment partner for their cancellation process.
+Orders placed through Checkout on Facebook and Instagram that were previously edited in Facebook Commerce Manager can't be canceled from the Shopify admin. Make changes through Facebook Commerce Manager instead.
+Orders created through third-party apps might have restrictions that prevent cancellation through the Shopify admin. Contact the app developer for guidance on managing these orders.
+Orders that are already canceled or deleted can't be canceled again.
+Bulk cancellation restrictions
+To ensure accurate refund calculations, you can only cancel up to 250 orders at one time. If you need to cancel more orders, process them in smaller batches.
+If your search returns more than 250 orders, narrow your search criteria before canceling.
+Permission restrictions
+You need the appropriate Orders permissions to cancel orders and issue refunds.
+If an order appears ineligible for cancellation but you believe it should be cancelable, check the order's Timeline section for detailed status information that might explain why cancellation isn't available.
+Archive orders manually
+
+
+Most orders that you're done with are automatically archived by default, but you can archive orders manually if you need to. If you deactivated automatic archiving, then you can keep your open orders view tidy by manually archiving orders.
+
+Note
+If your orders aren't archived automatically, then you can select Automatically archive the order in the Order processing section of the General settings in your Shopify admin.
+
+Archived orders are displayed on the Archived order view.
+
+Steps:
+Desktop
+From your Shopify admin, go to Orders.
+
+From the Orders page, click the number of the order that you want to archive.
+
+Click More actions, and then click Archive orders.
+
+Mobile
+The order status is Archived.
+
+You can also perform a bulk action to archive or unarchive multiple orders.
+
+Delete an order
+
+
+Deleted orders are removed from your Shopify admin and are no longer tracked in reports. Only the following order types can be deleted:
+
+test orders
+orders that were paid with a manual payment method
+orders that started as a draft and were then marked as paid
+orders that were imported through the Shopify API
+draft orders
+Note
+Orders that were paid with the Test payment gateway or with Shopify Payments in test mode can only be deleted if they are test orders.
+
+Before you can delete an order, it must be archived or canceled. Orders where payment has been paid for with a gift card can be archived, but not deleted.
+
+If you purchased a shipping label for the order but didn't use it, then void the label before deleting the order.
+
+Steps:
+From your Shopify admin, go to Orders.
+
+Click an archived or canceled order.
+
+Click Delete order, and then click Delete order to confirm.
+
